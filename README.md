@@ -4,17 +4,26 @@ The Godot 4 project built step-by-step in the [GodotBarn](https://github.com/Low
 
 Gameplay is inspired by the commercial game *Tiny Pasture*, but Pocket Pasture is an original project: its own name, its own free/CC0 art assets, no assets or trademarks from the original are used.
 
-## Project state: Lesson 1 starter
+## Project states
 
-This state of the repo is the **starting point** for Lesson 1 — a clean Godot 4 project with correct project settings and folder structure, but no gameplay logic yet:
+This repo holds two snapshots for Lesson 1, kept as git tags on `main` so either can be checked out independently:
+
+- [`lesson-1-starter`](https://github.com/LowSugarCoke/pocket-pasture/releases/tag/lesson-1-starter) — the clean starting point: correct project settings and folder structure, no gameplay logic yet.
+- [`lesson-1-completed`](https://github.com/LowSugarCoke/pocket-pasture/releases/tag/lesson-1-completed) — the full Lesson 1 core loop: buy an animal, watch it grow, collect the coins it earns, spend coins on more animals, and save/load progress between sessions.
+
+```
+git checkout lesson-1-starter    # or lesson-1-completed
+```
+
+Folder structure:
 
 - `scenes/` — scene files (`.tscn`)
 - `scripts/` — GDScript files (`.gd`)
 - `assets/` — art and other imported assets
 
-This snapshot is preserved under the git tag [`lesson-1-starter`](https://github.com/LowSugarCoke/pocket-pasture/releases/tag/lesson-1-starter), so it stays checkable out (`git checkout lesson-1-starter`) even after later work lands on `main`.
+## Art
 
-The Lesson 1 **completed** state (buy an animal → animal grows → grown animal earns coins → coins buy more animals, plus basic save/load) will be added as part of the Lesson 1 content ticket and tagged `lesson-1-completed`.
+All sprites in `assets/sprites/` are small, original, hand-authored SVG shapes made for this course — no external asset packs.
 
 ## Requirements
 
